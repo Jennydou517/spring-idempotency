@@ -28,12 +28,12 @@ the same key gets the first answer back, status and body as they were, without b
 repeat with a different body under the same key is refused, and a repeat that arrives while the first request is
 still running is told so instead of running beside it.
 
-> 🧩 **Built on [idempify](https://github.com/dmitriy-iliyov/idempify) `0.1.0`** - idempify claims a key
+> 🧩 **Built on [idempify](https://github.com/dmitriy-iliyov/idempify) `0.1.0`** - idempify is a Spring Boot Idempotency Starter that claims a key
 > atomically in PostgreSQL, keeps the answer of the operation on the claim's row, replays it to every repeat, and
 > refuses a repeat with another body. ride-service puts `@Idempotent` on its booking endpoint, keeps the
 > recorded answers in Redis in front of the store and counts every outcome in Micrometer. Configuration
 > reference: [idempify documentation](https://github.com/dmitriy-iliyov/idempify#readme). Receipts travel through
-> the [oncebox](https://github.com/dmitriy-iliyov/oncebox) `2.0.0` outbox and inbox.
+> the [oncebox](https://github.com/dmitriy-iliyov/oncebox) `2.0.0` - Spring Boot Outbox and Inbox Starter.
 
 ## 📑 Contents
 
