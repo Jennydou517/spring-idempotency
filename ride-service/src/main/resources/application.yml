@@ -64,6 +64,10 @@ oncebox:
           multiplier: 1.5
 
 rides:
+  reaper:
+    initial-delay: 1m
+    fixed-delay: 5m
+    batch-size: 1000
   receipts:
     topic:
       partitions: ${RIDE_RECEIPTS_TOPIC_PARTITIONS:3}
